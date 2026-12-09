@@ -2,7 +2,7 @@
    Caches the app shell (the single HTML file) and the Google Fonts it uses,
    so the app opens offline and after the first visit.
    Bump VERSION when you change any cached file. */
-const VERSION = 'aadati-v5';
+const VERSION = 'aadati-v4';
 const SHELL_CACHE = VERSION + '-shell';
 const FONT_CACHE = VERSION + '-fonts';
 
